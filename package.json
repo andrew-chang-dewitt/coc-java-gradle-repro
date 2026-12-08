@@ -1,0 +1,12 @@
+{
+  "name": "jdk-utils-gradle-layout-repro",
+  "private": true,
+  "description": "Minimal reproduction: jdk-utils misses JDKs provisioned by newer Gradle into ~/.gradle/jdks/<id>/",
+  "scripts": {
+    "repro": "node repro.js 0.5.1; node repro.js 0.7.0"
+  },
+  "dependencies": {
+    "jdk-utils-0.5.1": "npm:jdk-utils@0.5.1",
+    "jdk-utils-0.7.0": "npm:jdk-utils@0.7.0"
+  }
+}
